@@ -1,3 +1,5 @@
+The model needs a controller in order for it to do anything interesting.  Because a healthy human nervous system is thought to approximate an optimal controller, we implement a model predictive controller, which can perform nearly as well as a true optimal controller.
+
 # Model predictive control
 
 In the MPC framework, control at each time step is calculated by minimizing a cost function, *J*, subject to the system dynamics and state/control constraints. Previous work in the motor control field indicates that reaching tasks may follow a minimum jerk trajectory [(Flash and Hogan, 1985)](http://www.jneurosci.org/content/5/7/1688.short) and that human movements in general minimize effort (frequently approximated as a sum of squared muscle activation or control effort) [(Crowninsheild and Brand, 1981)](http://www.sciencedirect.com/science/article/pii/002192908190035X). In practice, these terms need to be combined with another term that encourages task accomplishment (e.g., distance from a desired target). Our minimization problem is therefore
