@@ -6,14 +6,14 @@ In the MPC framework, control at each time step is calculated by minimizing a co
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=\textup{s.t.}&space;\:&space;\:&space;&\overrightarrow{x}_{i&plus;1}&space;=&space;A\overrightarrow{x}_{i}&space;&plus;&space;B\overrightarrow{\tau}_{t}&space;&plus;&space;\overrightarrow{c}&space;\\" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\textup{s.t.}&space;\:&space;\:&space;&\overrightarrow{x}_{i&plus;1}&space;=&space;A\overrightarrow{x}_{i}&space;&plus;&space;B\overrightarrow{\tau}_{t}&space;&plus;&space;\overrightarrow{c}&space;\\" title="\textup{s.t.} \: \: &\overrightarrow{x}_{i+1} = A\overrightarrow{x}_{i} + B\overrightarrow{\tau}_{t} + \overrightarrow{c} \\" /></a>
 
-  <a href="https://www.codecogs.com/eqnedit.php?latex=&\overrightarrow{x}_{min}&space;\leq&space;\overrightarrow{x}_{i}&space;\leq&space;\overrightarrow{x}_{max}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?&\overrightarrow{x}_{min}&space;\leq&space;\overrightarrow{x}_{i}&space;\leq&space;\overrightarrow{x}_{max}" title="&\overrightarrow{x}_{min} \leq \overrightarrow{x}_{i} \leq \overrightarrow{x}_{max}" /></a>
+<a href="https://www.codecogs.com/eqnedit.php?latex=&\overrightarrow{x}_{min}&space;\leq&space;\overrightarrow{x}_{i}&space;\leq&space;\overrightarrow{x}_{max}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?&\overrightarrow{x}_{min}&space;\leq&space;\overrightarrow{x}_{i}&space;\leq&space;\overrightarrow{x}_{max}" title="&\overrightarrow{x}_{min} \leq \overrightarrow{x}_{i} \leq \overrightarrow{x}_{max}" /></a>
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=&\overrightarrow{\tau}_{min}&space;\leq&space;\overrightarrow{\tau}_{i}&space;\leq&space;\overrightarrow{\tau}_{max}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?&\overrightarrow{\tau}_{min}&space;\leq&space;\overrightarrow{\tau}_{i}&space;\leq&space;\overrightarrow{\tau}_{max}" title="&\overrightarrow{\tau}_{min} \leq \overrightarrow{\tau}_{i} \leq \overrightarrow{\tau}_{max}" /></a>
 
-where *W<sub>x</sub>* and *W<sub>&tau;</sub>* are weighting matrices. As is evident from the dynamic constraint, to perform this optimization with the MPC functions defined by the Multi-Parametric Toolbox (MPT, \citealt{Herceg2013}), dynamics must be linearized (in this case, made affine) about the current state and control. Note that the linear approximation is only reasonable for *i* "close" to *t*, which we assume to hold over the finite horizon. State and control constraints are biologically inspired by joint limits (estimated) and muscle limitations collected from the literature \citep{Chadwick2014,VanDijk1978}.
+where *W<sub>x</sub>* and *W<sub>&tau;</sub>* are weighting matrices. As is evident from the dynamic constraint, to perform this optimization with the MPC functions defined by the Multi-Parametric Toolbox (MPT, [Herceg et al., 2013](https://infoscience.epfl.ch/record/186265/files/mpt3_ecc2013_final.pdf)), dynamics must be linearized (in this case, made affine) about the current state and control. Note that the linear approximation is only reasonable for *i* "close" to *t*, which we assume to hold over the finite horizon. State and control constraints are biologically inspired by joint limits (estimated) and muscle limitations collected from the literature ([Chadwick et al., 2014](http://ieeexplore.ieee.org/document/4633670/), [van Dijk, 1978](http://link.springer.com/article/10.1007/BF00337354)).
 
-## Joint Control
+### Joint Control
 
-## Task-space control
+### Task-space control
 
-## Force control
+### Force control
