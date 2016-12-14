@@ -13,11 +13,7 @@ where *Q* and *R* are weighting matrices. As is evident from the dynamic constra
 
 ### Joint Control
 
-<a href="https://www.codecogs.com/eqnedit.php?latex=C&space;=&space;I" target="_blank"><img src="https://latex.codecogs.com/gif.latex?C&space;=&space;I" title="C = I" /></a>
-
-<a href="https://www.codecogs.com/eqnedit.php?latex=D&space;=&space;0" target="_blank"><img src="https://latex.codecogs.com/gif.latex?D&space;=&space;0" title="D = 0" /></a>
-
-<a href="https://www.codecogs.com/eqnedit.php?latex=g&space;=&space;\overrightarrow{0}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?g&space;=&space;\overrightarrow{0}" title="g = \overrightarrow{0}" /></a>
+<a href="https://www.codecogs.com/eqnedit.php?latex=C&space;=&space;I,&space;D&space;=&space;0,&space;g&space;=&space;\overrightarrow{0}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?C&space;=&space;I,&space;D&space;=&space;0,&space;g&space;=&space;\overrightarrow{0}" title="C = I, D = 0, g = \overrightarrow{0}" /></a>
 
 
 ### Task-space control
@@ -26,6 +22,5 @@ Control can sometimes be made more intuitive by specifying the reference in task
 <a href="https://www.codecogs.com/eqnedit.php?latex=y&space;=&space;g(x)&space;\approx&space;C&space;\overrightarrow{x_t}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?y&space;=&space;g(x)&space;\approx&space;C&space;\overrightarrow{x_t}" title="y = g(x) \approx C \overrightarrow{x_t}" /></a>
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=D&space;=&space;0,&space;g&space;=&space;\overrightarrow{0}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?D&space;=&space;0,&space;g&space;=&space;\overrightarrow{0}" title="D = 0, g = \overrightarrow{0}" /></a>
-
 
 ### Force control
