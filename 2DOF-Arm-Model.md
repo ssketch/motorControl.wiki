@@ -25,3 +25,9 @@ Gravity, G:
 Damping, B:  (Note: I think the code has something different than this, I'll check soon)
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=B&space;=&space;\begin{bmatrix}&space;b_{1}&space;&&space;0&space;\\&space;0&space;&&space;b_{2}&space;\end{bmatrix}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?B&space;=&space;\begin{bmatrix}&space;b_{1}&space;&&space;0&space;\\&space;0&space;&&space;b_{2}&space;\end{bmatrix}" title="B = \begin{bmatrix} b_{1} & 0 \\ 0 & b_{2} \end{bmatrix}" /></a>
+
+## Model Kinematics
+
+Forward kinematics:
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=y_{shoulder}&space;=&space;\begin{bmatrix}&space;0&space;\\&space;0&space;\end{bmatrix}&space;\\&space;y_{elbow}&space;=&space;y_{shoulder}&space;&plus;&space;\begin{bmatrix}&space;L_1&space;cos(\theta_1)&space;\\&space;L_1&space;sin(\theta_1)&space;\end{bmatrix}&space;\\&space;y_{hand}&space;=&space;y_{elbow}&space;&plus;&space;\begin{bmatrix}&space;L_2&space;cos(\theta_1&space;&plus;&space;\theta_2)&space;\\&space;L_2&space;sin(\theta_1&space;&plus;&space;\theta_2)&space;\end{bmatrix}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?y_{shoulder}&space;=&space;\begin{bmatrix}&space;0&space;\\&space;0&space;\end{bmatrix}&space;\\&space;y_{elbow}&space;=&space;y_{shoulder}&space;&plus;&space;\begin{bmatrix}&space;L_1&space;cos(\theta_1)&space;\\&space;L_1&space;sin(\theta_1)&space;\end{bmatrix}&space;\\&space;y_{hand}&space;=&space;y_{elbow}&space;&plus;&space;\begin{bmatrix}&space;L_2&space;cos(\theta_1&space;&plus;&space;\theta_2)&space;\\&space;L_2&space;sin(\theta_1&space;&plus;&space;\theta_2)&space;\end{bmatrix}" title="y_{shoulder} = \begin{bmatrix} 0 \\ 0 \end{bmatrix} \\ y_{elbow} = y_{shoulder} + \begin{bmatrix} L_1 cos(\theta_1) \\ L_1 sin(\theta_1) \end{bmatrix} \\ y_{hand} = y_{elbow} + \begin{bmatrix} L_2 cos(\theta_1 + \theta_2) \\ L_2 sin(\theta_1 + \theta_2) \end{bmatrix}" /></a>
