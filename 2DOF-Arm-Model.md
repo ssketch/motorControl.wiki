@@ -5,14 +5,23 @@ The human arm, constrained to operate in the transverse plane intersecting the s
 ## Model dynamics
 The equations of motion relating joint torques to the resulting motions are given by the equation:
 
-<a href="https://www.codecogs.com/eqnedit.php?latex=\overrightarrow{\dot{x}}&space;=&space;\begin{bmatrix}&space;\dot{\overrightarrow{\theta}}&space;\\&space;M^{-1}(u-V-G-D)&space;\end{bmatrix}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\overrightarrow{\dot{x}}&space;=&space;\begin{bmatrix}&space;\dot{\overrightarrow{\theta}}&space;\\&space;M^{-1}(u-V-G-D)&space;\end{bmatrix}" title="\overrightarrow{\dot{x}} = \begin{bmatrix} \dot{\overrightarrow{\theta}} \\ M^{-1}(u-V-G-D) \end{bmatrix}" /></a>
+<a href="https://www.codecogs.com/eqnedit.php?latex=\overrightarrow{\dot{x}}&space;=&space;\begin{bmatrix}&space;\dot{\overrightarrow{\theta}}&space;\\&space;M^{-1}(u-V-G-B)&space;\end{bmatrix}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\overrightarrow{\dot{x}}&space;=&space;\begin{bmatrix}&space;\dot{\overrightarrow{\theta}}&space;\\&space;M^{-1}(u-V-G-B)&space;\end{bmatrix}" title="\overrightarrow{\dot{x}} = \begin{bmatrix} \dot{\overrightarrow{\theta}} \\ M^{-1}(u-V-G-B) \end{bmatrix}" /></a>
 
 
 Mass matrix, M:
 
+<a href="https://www.codecogs.com/eqnedit.php?latex=&M&space;&&=&space;\begin{bmatrix}&space;M_{11}&space;&&space;M_{12}&space;\\&space;M_{21}&space;&&space;M_{22}&space;\end{bmatrix}&space;\\&space;\\&space;&M_{11}&space;&&=&space;I_{1}&space;&plus;&space;m_{1}{L_{c1}}^{2}&space;&plus;&space;I_{2}&space;&plus;&space;m_{2}({L_{1}}^{2}&space;&plus;&space;{L_{c2}}^{2})&space;&plus;&space;2&space;m_{2}L_{1}L_{c2}\cos\theta_{2}&space;\\&space;&M_{12}&space;&&=&space;I_{2}&space;&plus;&space;m_{2}{L_{c2}}^{2}&space;&plus;&space;m_{2}L_{1}L_{c2}\cos\theta_{2}&space;\\&space;&M_{21}&space;&&=&space;M_{12}&space;\\&space;&M_{22}&space;&&=&space;I_{2}&space;&plus;&space;m_{2}{L_{c2}}^{2}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?&M&space;&&=&space;\begin{bmatrix}&space;M_{11}&space;&&space;M_{12}&space;\\&space;M_{21}&space;&&space;M_{22}&space;\end{bmatrix}&space;\\&space;\\&space;&M_{11}&space;&&=&space;I_{1}&space;&plus;&space;m_{1}{L_{c1}}^{2}&space;&plus;&space;I_{2}&space;&plus;&space;m_{2}({L_{1}}^{2}&space;&plus;&space;{L_{c2}}^{2})&space;&plus;&space;2&space;m_{2}L_{1}L_{c2}\cos\theta_{2}&space;\\&space;&M_{12}&space;&&=&space;I_{2}&space;&plus;&space;m_{2}{L_{c2}}^{2}&space;&plus;&space;m_{2}L_{1}L_{c2}\cos\theta_{2}&space;\\&space;&M_{21}&space;&&=&space;M_{12}&space;\\&space;&M_{22}&space;&&=&space;I_{2}&space;&plus;&space;m_{2}{L_{c2}}^{2}" title="&M &&= \begin{bmatrix} M_{11} & M_{12} \\ M_{21} & M_{22} \end{bmatrix} \\ \\ &M_{11} &&= I_{1} + m_{1}{L_{c1}}^{2} + I_{2} + m_{2}({L_{1}}^{2} + {L_{c2}}^{2}) + 2 m_{2}L_{1}L_{c2}\cos\theta_{2} \\ &M_{12} &&= I_{2} + m_{2}{L_{c2}}^{2} + m_{2}L_{1}L_{c2}\cos\theta_{2} \\ &M_{21} &&= M_{12} \\ &M_{22} &&= I_{2} + m_{2}{L_{c2}}^{2}" /></a>
+
+
 Coriolis and centrifugal forces, V:
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=&V&space;&&=&space;\begin{bmatrix}&space;V_{1}&space;\\&space;V_{2}&space;\end{bmatrix}&space;\\&space;\\&space;&V_{1}&space;&&=&space;-m_{2}L_{1}L_{c2}(2{\dot\theta_{1}}{\dot\theta_{2}}&space;&plus;&space;{\dot\theta_{2}}^{2})\sin\theta_{2}\\&space;&V_{2}&space;&&=&space;m_{2}L_{1}L_{c2}{\dot\theta_{2}}^{2}\sin\theta_{2}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?&V&space;&&=&space;\begin{bmatrix}&space;V_{1}&space;\\&space;V_{2}&space;\end{bmatrix}&space;\\&space;\\&space;&V_{1}&space;&&=&space;-m_{2}L_{1}L_{c2}(2{\dot\theta_{1}}{\dot\theta_{2}}&space;&plus;&space;{\dot\theta_{2}}^{2})\sin\theta_{2}\\&space;&V_{2}&space;&&=&space;m_{2}L_{1}L_{c2}{\dot\theta_{2}}^{2}\sin\theta_{2}" title="&V &&= \begin{bmatrix} V_{1} \\ V_{2} \end{bmatrix} \\ \\ &V_{1} &&= -m_{2}L_{1}L_{c2}(2{\dot\theta_{1}}{\dot\theta_{2}} + {\dot\theta_{2}}^{2})\sin\theta_{2}\\ &V_{2} &&= m_{2}L_{1}L_{c2}{\dot\theta_{2}}^{2}\sin\theta_{2}" /></a>
+
 
 Gravity, G:
 
+<a href="https://www.codecogs.com/eqnedit.php?latex=G&space;=&space;\begin{bmatrix}&space;0&space;\\&space;0&space;\end{bmatrix}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?G&space;=&space;\begin{bmatrix}&space;0&space;\\&space;0&space;\end{bmatrix}" title="G = \begin{bmatrix} 0 \\ 0 \end{bmatrix}" /></a>
 
-Damping, D:
+Damping, B:  (Note: I think the code has something different than this, I'll check soon)
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=B&space;=&space;\begin{bmatrix}&space;b_{1}&space;&&space;0&space;\\&space;0&space;&&space;b_{2}&space;\end{bmatrix}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?B&space;=&space;\begin{bmatrix}&space;b_{1}&space;&&space;0&space;\\&space;0&space;&&space;b_{2}&space;\end{bmatrix}" title="B = \begin{bmatrix} b_{1} & 0 \\ 0 & b_{2} \end{bmatrix}" /></a>
