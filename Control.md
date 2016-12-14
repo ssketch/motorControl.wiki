@@ -12,7 +12,7 @@ where *Q* and *R* are weighting matrices. As is evident from the dynamic constra
 
 
 ### Joint Control
-Classically, robots are controlled to match user-specified joint angles.  We implement a method to permit users to do this simply by minimizing the difference between the state vector, *x<sub>t<\sub>*, and a reference vector, *r*.
+Classically, robots are controlled to match user-specified joint angles.  We implement a method to permit users to do this simply by minimizing the difference between the state vector, *x<sub>t*, and a reference vector, *r*.
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=C&space;=&space;I,&space;D&space;=&space;0,&space;g&space;=&space;\overrightarrow{0}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?C&space;=&space;I,&space;D&space;=&space;0,&space;g&space;=&space;\overrightarrow{0}" title="C = I, D = 0, g = \overrightarrow{0}" /></a>
 
