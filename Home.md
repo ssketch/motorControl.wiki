@@ -8,10 +8,8 @@ This repository implements an optimal control framework for creating generative 
 
 **main_workspace.m:** script that generates a plot of the workspace for a given model based on subject parameters
 
-**main_forceEnv.m:** script for computing the envelope of maximum forces exertable by the model arm at a given posture
 
-
-## Included methods:
+## Included functions:
 **control.m:** function for determining the near-optimal model predictive control inputs for the included models
 
 **plant.m:** function for integrating model dynamics forward in time by one time step
