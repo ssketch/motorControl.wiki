@@ -1,0 +1,1 @@
+Model dynamics are integrated forwards using a variable time step 4th order Runge-Kutta method commonly used in Matlab: `ode45.m`.
