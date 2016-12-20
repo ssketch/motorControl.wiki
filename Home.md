@@ -22,4 +22,4 @@ This repository implements an optimal control framework for creating generative 
 ## Included models:
 **2 Degree-of-freedom planar arm model:** this class contains methods for simulating an RR robotic arm with dynamic properties (mass, inertia, damping, torque limits, etc.) scaled to subject properties (mass and height)
 
-**4 Degree-of-freedom planar arm model:** this class contains methods for simulating an RRRR robotic arm with dynamic properties (mass, inertia, damping, torque limits, etc.) scaled to subject properties (mass and height) [Under construction]
+**4 Degree-of-freedom 3-dimensional arm model:** this class contains methods for simulating an RRRR robotic arm with dynamic properties (mass, inertia, damping, torque limits, etc.) scaled to subject properties (mass and height) [Under construction]
