@@ -32,6 +32,7 @@ This software relies on a couple of other packages to solve MPC problems and plo
 ### [MPT3 toolbox](http://people.ee.ethz.ch/~mpt/3/) 
 This toolbox helps to easily formulate and solve linear MPC problems.  The code for this toolbox is included in the include folder in the repository and can be installed by running the function, motorControl/MPC/include/install_mpt3.m.
 
-### EPS to PDF
+### [Export Figure](https://www.mathworks.com/matlabcentral/fileexchange/23629-export-fig)
+This toolbox exports figures nicely to a number of vector and bitmap formats.
 
 # Running 
