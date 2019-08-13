@@ -36,3 +36,7 @@ This toolbox helps to easily formulate and solve linear MPC problems.  The code 
 This toolbox exports figures nicely to a number of vector and bitmap formats.
 
 # Running 
+
+
+# More information
+We published a short conference paper that describes this project in more detail and presents some preliminary results in the 2017 IEEE [International Conference on Rehabilitation Robotics](https://ieeexplore.ieee.org/xpl/conhome/8001594/proceeding).  The paper is posted [here](https://ieeexplore.ieee.org/abstract/document/8009217).
